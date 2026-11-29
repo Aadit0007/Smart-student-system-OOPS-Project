@@ -1,0 +1,3 @@
+META	7	0.0
+ITEM	1	lost	Black leather wallet	Wallet	Has student ID and a blue card inside	Library 2nd floor	amira@campus.edu	2026-11-19	false
+ITEM	2	found	Wallet black leather	Wallet	Found with a student ID card	Library	Security desk, Block A	2026-11-19	false
